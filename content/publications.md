@@ -5,6 +5,16 @@ layout: "publications"
 summary: "academic publications"
 ---
 
+**2026** 
+>
+
+[ScoreMix: Synthetic Data Generation by Score Composition in Diffusion Models Improves Recognition](https://parsa-ra.github.io/scoremix/)
+
+ International Conference on Machine Learning (ICML), July 2026
+
+**Parsa Rahimi**, Sébastien Marcel
+
+------
 **2025** 
 >
 

@@ -1,0 +1,17 @@
+---
+title: "AugGen Accepted at NeurIPS 2025"
+redirect: "https://parsa-ra.github.io/auggen/"
+summary: "Paper on AugGen: Synthetic Augmentation Can Improve Discriminative Models accepted at the Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025)."
+date: 2025-09-19
+series: ["Paper", "Conference Paper"]
+weight: 1
+tags: ["Paper", "Conference Paper"]
+author: "Parsa Rahimi"
+cover:
+    image: "auggen.png"
+    alt: "AugGen: Synthetic Augmentation Can Improve Discriminative Models"
+    caption: "AugGen Overview"
+    relative: true
+---
+
+The paper **AugGen: Synthetic Augmentation Can Improve Discriminative Models** (Parsa Rahimi, Damien Teney, Sébastien Marcel) was accepted at the Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025).

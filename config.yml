@@ -19,7 +19,7 @@ minify:
 
 languages:
     en:
-        languageName: "English"
+        label: "English"
         weight: 1
         taxonomies:
           category: categories
@@ -102,7 +102,7 @@ params:
         ProfilePic: >
             ![mypic](me.jpg)
         Content: >
-            I am a PhD student at School of Engineering at [École Polytechnique Fédérale de Lausanne (EPFL)](https://www.epfl.ch/en/) and a Research Assistant at [Biometric Group](https://www.idiap.ch/en/scientific-research/biometrics-security-and-privacy) in [Idiap Research Institute](https://www.idiap.ch/en) under supervision of [Prof. Marcel](https://www.idiap.ch/~marcel/professional/Welcome.html) and [Prof. Alahi](https://people.epfl.ch/alexandre.alahi?lang=en). Previously I got my masters in Electrical Engineering from [Sharif University of Technology](https://en.sharif.edu/), under supervision of [Dr. Arash Amini](https://sharif.ir/~aamini/). 
+            I am a PhD student at School of Engineering at [École Polytechnique Fédérale de Lausanne (EPFL)](https://www.epfl.ch/en/) and a Research Assistant at [Biometric Group](https://www.idiap.ch/en/scientific-research/biometrics-security-and-privacy) in [Idiap Research Institute](https://www.idiap.ch/en) under supervision of [Prof. Marcel](https://www.idiap.ch/~marcel/professional/Welcome.html) and [Prof. Alahi](https://people.epfl.ch/alexandre.alahi?lang=en). Recently, I was a Research Scientist Intern at [J&J Innovative Medicine](https://www.jnj.com/innovative-medicine). Previously I got my masters in Electrical Engineering from [Sharif University of Technology](https://en.sharif.edu/), under supervision of [Dr. Arash Amini](https://sharif.ir/~aamini/). 
 
             > 
 
@@ -187,7 +187,7 @@ privacy:
         disabled: false
         simple: true
 
-    twitter:
+    x:
         disabled: false
         enableDNT: true
         simple: true
@@ -203,5 +203,5 @@ privacy:
 services:
     instagram:
         disableInlineCSS: true
-    twitter:
+    x:
         disableInlineCSS: true

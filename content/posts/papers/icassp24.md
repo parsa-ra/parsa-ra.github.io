@@ -1,13 +1,11 @@
 ---
-title: "Paper at ICASSP 2024"
-summary: Our paper got accepted at [ICASSP 2024](https://2024.ieeeicassp.org/). May see you in Korea ;').
+title: "Paper Presentation at ICASSP 2024"
+summary: "Paper introducing Deep Variational Privacy Funnel (DVPF) accepted at the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2024)."
 date: 2024-02-11
 series: ["Conference Paper"]
 weight: 1
-aliases: ["/papermod-installation"]
 tags: ["Paper", "Conference Paper"]
 author: "Parsa Rahimi"
 ---
 
-In this paper we introduced the concept of DVPF (Deep Variational Privacy Funnel).
-
+The paper **Deep Variational Privacy Funnel: General Modeling with Applications in Face Recognition** (Behrooz Razeghi, Parsa Rahimi, Sébastien Marcel) was presented at the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2024) in Seoul, South Korea.
