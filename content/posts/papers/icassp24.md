@@ -4,7 +4,10 @@ summary: "Paper introducing Deep Variational Privacy Funnel (DVPF) accepted at t
 date: 2024-02-11
 series: ["Conference Paper"]
 weight: 1
-tags: ["Paper", "Conference Paper"]
+tags: ["Paper", "Conference Paper", "Privacy", "Face Recognition"]
+venue:
+    name: "ICASSP"
+    year: 2024
 author: "Parsa Rahimi"
 ---
 

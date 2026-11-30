@@ -1,11 +1,14 @@
 ---
-title: "Oral Presentation at ECCV Workshop 2024"
+title: "Presentation at ECCV"
 redirect: "https://parsa-ra.github.io/syn2auth/"
-summary: "Paper on Synthetic to Authentic: Transferring Realism to 3D Face Renderings for Boosting Face Recognition accepted for oral presentation at the ECCV 2024 Workshop on Synthetic Data in Computer Vision."
+summary: "Paper on Synthetic to Authentic: Transferring Realism to 3D Face Renderings for Boosting Face Recognition presented at ECCV 2024 in Milan, Italy."
 date: 2024-09-01
-series: ["Conference Paper"]
+series: ["Paper"]
 weight: 1
-tags: ["Paper", "Conference Paper"]
+tags: ["Paper", "Synthetic Data", "Face Recognition"]
+venue:
+    name: "ECCV"
+    year: 2024
 author: "Parsa Rahimi"
 cover:
     image: "syn2auth.png"
@@ -14,4 +17,4 @@ cover:
     relative: true
 ---
 
-The paper **Synthetic to Authentic: Transferring Realism to 3D Face Renderings for Boosting Face Recognition** (Parsa Rahimi, Behrooz Razeghi, Sébastien Marcel) was presented as an oral paper at the European Conference on Computer Vision (ECCV 2024) Workshop on Synthetic Data in Computer Vision in Milan, Italy.
+The paper **Synthetic to Authentic: Transferring Realism to 3D Face Renderings for Boosting Face Recognition** (Parsa Rahimi, Behrooz Razeghi, Sébastien Marcel) was presented at ECCV 2024 in Milan, Italy.

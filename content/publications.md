@@ -8,6 +8,13 @@ summary: "academic publications"
 **2026** 
 >
 
+[Do Knowledge and Reasoning Oriented Benchmarks Induce Stable Representation Signatures in LLMs?](https://parsa-ra.github.io/lmbehave/)
+
+ NeurIPS 2026 Workshop on Interpretability as a Science, December 2026
+
+**Parsa Rahimi**, Azim Dehghani Amirabad
+
+
 [ScoreMix: Synthetic Data Generation by Score Composition in Diffusion Models Improves Recognition](https://parsa-ra.github.io/scoremix/)
 
  International Conference on Machine Learning (ICML), July 2026

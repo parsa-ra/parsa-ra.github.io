@@ -5,6 +5,9 @@ date: 2026-06-01
 series: ["Experience"]
 weight: 1
 tags: ["Experience", "Internship"]
+venue:
+    name: "J&J"
+    track: "Internship"
 author: "Parsa Rahimi"
 cover:
     image: "jjinnomed.svg"

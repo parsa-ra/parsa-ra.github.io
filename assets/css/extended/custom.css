@@ -25,7 +25,9 @@
     width: 100%;
     height: 150px;
     object-fit: contain;
-    background-color: var(--theme);
+    box-sizing: border-box;
+    padding: 6px;
+    background-color: #fff; /* figures have dark labels, so keep white in dark mode */
     border-radius: var(--radius);
 }
 
@@ -60,3 +62,176 @@
         grid-row: auto;
     }
 }
+
+/* Cards: venue and date above the title */
+
+.post-entry:has(.entry-cover) .entry-footer { grid-row: 1; }
+.post-entry:has(.entry-cover) .entry-header { grid-row: 2; }
+.post-entry:has(.entry-cover) .entry-content { grid-row: 3; }
+
+.post-entry:not(:has(.entry-cover)) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.post-entry:not(:has(.entry-cover)) .entry-footer { order: -1; }
+
+.post-entry .entry-content { margin: 4px 0; }
+
+.post-entry {
+    transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.post-entry:hover {
+    border-color: var(--tertiary);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 680px) {
+    .post-entry:has(.entry-cover) .entry-footer,
+    .post-entry:has(.entry-cover) .entry-header,
+    .post-entry:has(.entry-cover) .entry-content { grid-row: auto; }
+    .post-entry:has(.entry-cover) .entry-footer { order: 1; }
+    .post-entry:has(.entry-cover) .entry-header { order: 2; }
+    .post-entry:has(.entry-cover) .entry-content { order: 3; }
+}
+
+/* Venue badges */
+
+.venue-badge {
+    --venue: #555;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-inline-end: 8px;
+    padding: 2px 10px;
+    border: 1px solid var(--venue);
+    border-radius: 999px;
+    color: var(--venue);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+
+.venue-badge::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--venue);
+}
+
+.venue-neurips { --venue: #6d3fc0; }
+.venue-icml { --venue: #1f5fbf; }
+.venue-eccv { --venue: #0b7a6b; }
+.venue-icassp { --venue: #a35a00; }
+.venue-ijcb { --venue: #3f7a1c; }
+.venue-jj { --venue: #c8102e; }
+
+.dark .venue-badge { --venue: #bbb; }
+.dark .venue-neurips { --venue: #b99cf5; }
+.dark .venue-icml { --venue: #8ab8f8; }
+.dark .venue-eccv { --venue: #5fd0be; }
+.dark .venue-icassp { --venue: #f0b35a; }
+.dark .venue-ijcb { --venue: #9bd46e; }
+.dark .venue-jj { --venue: #ff8a94; }
+
+/* Tags page */
+
+.terms-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+}
+
+.terms-tags li { margin: 0; }
+
+.terms-tags a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px 8px 16px;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    transition: transform 0.1s, border-color 0.15s;
+}
+
+.terms-tags a:hover { border-color: var(--secondary); }
+
+.terms-tags a > sup {
+    position: static;
+    min-width: 24px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: var(--tertiary);
+    font-size: 12px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.terms-tags a > sup sup {
+    position: static;
+    font-size: inherit;
+    line-height: inherit;
+    vertical-align: baseline;
+}
+
+/* Contact page */
+
+.contact-intro { margin-bottom: var(--gap); }
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-grid li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 18px;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.contact-card:hover {
+    border-color: var(--secondary);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.contact-icon { flex: none; display: flex; }
+.contact-icon svg { width: 26px; height: 26px; }
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.contact-text span {
+    color: var(--secondary);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* The resume icon has no fill of its own, so it stayed black in dark mode */
+
+a[href$="resume.pdf"] svg { fill: currentColor; }

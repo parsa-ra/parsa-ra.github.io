@@ -5,7 +5,10 @@ summary: "Paper on AugGen: Synthetic Augmentation Can Improve Discriminative Mod
 date: 2025-09-19
 series: ["Paper", "Conference Paper"]
 weight: 1
-tags: ["Paper", "Conference Paper"]
+tags: ["Paper", "Conference Paper", "Synthetic Data", "Diffusion Models"]
+venue:
+    name: "NeurIPS"
+    year: 2025
 author: "Parsa Rahimi"
 cover:
     image: "auggen.png"

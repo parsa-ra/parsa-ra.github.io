@@ -1,0 +1,23 @@
+{{- define "main" }}
+<header class="page-header">
+    <h1>{{ .Title }}</h1>
+</header>
+<div class="post-content contact-intro">{{ .Content }}</div>
+<ul class="contact-grid">
+    {{- $emails := where site.Params.socialIcons "name" "email" }}
+    {{- $others := where site.Params.socialIcons "name" "ne" "email" }}
+    {{- range $emails | append $others }}
+    {{- if .detail }}
+    <li>
+        <a class="contact-card" href="{{ .url | safeURL }}"{{ if not (hasPrefix .url "mailto:") }} target="_blank" rel="noopener noreferrer me"{{ end }}>
+            <span class="contact-icon" aria-hidden="true">{{ partial "svg.html" . }}</span>
+            <span class="contact-text">
+                <strong>{{ .title }}</strong>
+                <span>{{ .detail }}</span>
+            </span>
+        </a>
+    </li>
+    {{- end }}
+    {{- end }}
+</ul>
+{{- end }}

@@ -4,7 +4,10 @@ summary: "Paper on modeling disentangled latent space for responsible face datas
 date: 2023-08-01
 series: ["Conference Paper"]
 weight: 1
-tags: ["Paper", "Conference Paper"]
+tags: ["Paper", "Conference Paper", "Synthetic Data", "Face Recognition", "Fairness"]
+venue:
+    name: "IJCB"
+    year: 2023
 author: "Parsa Rahimi"
 cover:
     image: "DisentangledAutoEncoder_ijcb23.png"

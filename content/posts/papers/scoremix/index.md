@@ -5,7 +5,10 @@ summary: "Presentation of ScoreMix: Synthetic Data Generation by Score Compositi
 date: 2026-07-20
 series: ["Paper", "Conference Paper"]
 weight: 1
-tags: ["Paper", "Conference Paper"]
+tags: ["Paper", "Conference Paper", "Synthetic Data", "Diffusion Models"]
+venue:
+    name: "ICML"
+    year: 2026
 author: "Parsa Rahimi"
 cover:
     image: "scoremix_teaser.png"
