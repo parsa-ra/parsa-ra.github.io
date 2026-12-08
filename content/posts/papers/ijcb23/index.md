@@ -8,6 +8,9 @@ tags: ["Paper", "Conference Paper", "Synthetic Data", "Face Recognition", "Fairn
 venue:
     name: "IJCB"
     year: 2023
+links:
+    paper: "https://arxiv.org/abs/2309.08442"
+    code: "https://github.com/parsa-ra/LatentPlayInterface"
 author: "Parsa Rahimi"
 cover:
     image: "DisentangledAutoEncoder_ijcb23.png"

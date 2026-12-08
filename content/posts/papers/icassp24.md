@@ -8,6 +8,9 @@ tags: ["Paper", "Conference Paper", "Privacy", "Face Recognition"]
 venue:
     name: "ICASSP"
     year: 2024
+links:
+    paper: "https://arxiv.org/abs/2401.14792"
+    code: "https://gitlab.idiap.ch/biometric/icassp2024.dvpf"
 author: "Parsa Rahimi"
 ---
 

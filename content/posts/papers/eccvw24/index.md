@@ -9,6 +9,10 @@ tags: ["Paper", "Synthetic Data", "Face Recognition"]
 venue:
     name: "ECCV"
     year: 2024
+links:
+    project: "https://parsa-ra.github.io/syn2auth/"
+    paper: "https://arxiv.org/abs/2407.07627"
+    code: "https://gitlab.idiap.ch/biometric/code.syn2auth"
 author: "Parsa Rahimi"
 cover:
     image: "syn2auth.png"

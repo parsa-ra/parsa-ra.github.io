@@ -9,6 +9,10 @@ tags: ["Paper", "Conference Paper", "Synthetic Data", "Diffusion Models"]
 venue:
     name: "ICML"
     year: 2026
+links:
+    project: "https://parsa-ra.github.io/scoremix/"
+    paper: "https://arxiv.org/abs/2506.10226"
+    code: "https://parsa-ra.github.io/scoremix/"
 author: "Parsa Rahimi"
 cover:
     image: "scoremix_teaser.png"

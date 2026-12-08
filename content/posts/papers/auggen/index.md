@@ -9,6 +9,10 @@ tags: ["Paper", "Conference Paper", "Synthetic Data", "Diffusion Models"]
 venue:
     name: "NeurIPS"
     year: 2025
+links:
+    project: "https://parsa-ra.github.io/auggen/"
+    paper: "https://arxiv.org/abs/2503.11544"
+    code: "https://parsa-ra.github.io/auggen/"
 author: "Parsa Rahimi"
 cover:
     image: "auggen.png"
