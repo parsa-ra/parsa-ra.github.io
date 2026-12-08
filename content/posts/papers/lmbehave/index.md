@@ -1,5 +1,5 @@
 ---
-title: "LMBehave Accepted at NeurIPS 2026 Workshop"
+title: "LMBehave Accepted at NeurIPS 2026 InterpScience"
 redirect: "https://parsa-ra.github.io/lmbehave/"
 summary: "Paper on LMBehave: Do Knowledge and Reasoning Oriented Benchmarks Induce Stable Representation Signatures in LLMs? accepted at the NeurIPS 2026 Workshop on Interpretability as a Science."
 date: 2026-09-29
